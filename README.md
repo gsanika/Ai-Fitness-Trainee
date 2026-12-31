@@ -1,5 +1,7 @@
 # 🏋️ AI Fitness Trainer
 
+**🔗 [Live demo](https://ai-fitness-trainee-aoiwhzwihfso3yvf8abwzs.streamlit.app/)**
+
 > Real-time exercise detection, rep counting, and posture feedback using your webcam — powered by OpenCV and MediaPipe Pose.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat-square&logo=python)
